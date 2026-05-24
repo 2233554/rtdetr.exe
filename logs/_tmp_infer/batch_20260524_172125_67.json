@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "runtime": "auto",
+  "provider_message": "自动选择CPU",
+  "available_providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "used_providers": [
+    "CPUExecutionProvider"
+  ],
+  "inputs": [
+    {
+      "name": "images",
+      "shape": [
+        "N",
+        3,
+        640,
+        640
+      ],
+      "type": "tensor(float)"
+    },
+    {
+      "name": "orig_target_sizes",
+      "shape": [
+        "N",
+        2
+      ],
+      "type": "tensor(int64)"
+    }
+  ],
+  "input_feed_keys": [
+    "images",
+    "orig_target_sizes"
+  ],
+  "used_orig_target_sizes": true,
+  "output_names": [
+    "labels",
+    "boxes",
+    "scores"
+  ],
+  "output_shapes": [
+    [
+      1,
+      300
+    ],
+    [
+      1,
+      300,
+      4
+    ],
+    [
+      1,
+      300
+    ]
+  ],
+  "result_image": "C:\\Users\\13481\\Desktop\\dist\\TumorDetector\\results\\Tr-gl_0461_jpg.rf.6e7f4f0ae16113a654362837cf191105_detected.jpg",
+  "detections": [
+    {
+      "box": [
+        225.08758544921875,
+        201.630859375,
+        316.2013244628906,
+        298.7220764160156
+      ],
+      "score": 0.8565976619720459,
+      "label": 0
+    }
+  ]
+}

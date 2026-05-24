@@ -1,0 +1,58 @@
+{
+  "profiles": [
+    {
+      "id": "auto",
+      "name": "自动推荐",
+      "gpu_type": "自动",
+      "infer_runtime": "auto",
+      "python_exe": "runtime/cpu/python.exe",
+      "fallback_python": "python",
+      "note": "自动推荐主要用于界面选择；如果没有创建对应 runtime，会回退到系统 python。"
+    },
+    {
+      "id": "cpu",
+      "name": "CPU版",
+      "gpu_type": "CPU",
+      "infer_runtime": "cpu",
+      "python_exe": "runtime/cpu/python.exe",
+      "fallback_python": "python",
+      "note": "兼容性最好；无独立显卡也能识别。"
+    },
+    {
+      "id": "nvidia",
+      "name": "N卡 NVIDIA CUDA版",
+      "gpu_type": "NVIDIA",
+      "infer_runtime": "cuda",
+      "python_exe": "runtime/nvidia/python.exe",
+      "fallback_python": "python",
+      "note": "适合 NVIDIA 显卡；推理调用 runtime/nvidia 中的 onnxruntime-gpu。"
+    },
+    {
+      "id": "amd",
+      "name": "A卡 AMD DirectML版",
+      "gpu_type": "AMD",
+      "infer_runtime": "directml",
+      "python_exe": "runtime/directml/python.exe",
+      "fallback_python": "python",
+      "note": "适合 Windows 下 AMD 显卡通过 DirectML 推理。"
+    },
+    {
+      "id": "intel_directml",
+      "name": "I卡 Intel DirectML版",
+      "gpu_type": "Intel",
+      "infer_runtime": "directml",
+      "python_exe": "runtime/directml/python.exe",
+      "fallback_python": "python",
+      "note": "适合 Intel 核显/Arc 通过 DirectML 推理。"
+    },
+    {
+      "id": "intel_openvino",
+      "name": "I卡 Intel OpenVINO版",
+      "gpu_type": "Intel",
+      "infer_runtime": "openvino",
+      "python_exe": "runtime/openvino/python.exe",
+      "fallback_python": "python",
+      "note": "适合 Intel CPU/GPU/NPU 做 OpenVINO 推理加速。"
+    }
+  ]
+}
